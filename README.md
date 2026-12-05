@@ -1,5 +1,7 @@
 # Ex.No:06 JavaScript Calculator
-## Date:
+## Date: 05 / 12 / 2026
+## Ref no :26018149
+## Name : Dakshinya sri .M
 ## AIM
 
 To design and develop a simple calculator using HTML, CSS, and JavaScript to perform basic arithmetic operations such as addition, subtraction, multiplication, and division.
@@ -18,10 +20,110 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 10. Test the calculator with different arithmetic operations.
 
 ## PROGRAM
-
+```
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>JavaScript Calculator</title>
+        <style>
+            body
+            {
+                background-color:lightcyan;
+            }
+            .calc
+            {
+                margin:85px auto auto auto;
+                height:560px;
+                width: 400px;
+                border:5px solid darkblue;
+                border-radius:15px;
+                background-color: cornflowerblue;
+            }
+            h1
+            {
+                color:darkblue;
+                text-align:center;
+                font-size:35px;
+                font-family:monospace;
+            }
+            .rows
+            {
+                display:flex;
+                justify-content:center;
+            }
+            input
+            {
+                font-family:monospace;
+                font-size:30px;
+                border-radius:10px;
+                background-color: cornflowerblue;
+                color:darkblue;
+                border: 3px solid darkblue;
+            }
+            input[type='text']
+            {
+                margin: 5px auto 25px auto;
+                height:65px;
+                width: 320px;    
+                text-align: right;
+                background-color: cornflowerblue;
+            }
+            input[type='button']
+            {
+                height: 75px;
+                width: 75px;
+                margin: 5px;
+            }
+            input[type='button'][value='=']
+            {
+                background-color:green;
+            }
+            input[type='button'][value='C']
+            {
+                background-color:red;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="calc">
+            <h1>Simple Calculator</h1>
+            <div style="text-align: center;">
+                <input type="text" id="cal">
+            </div>
+            <div class="rows">
+                <input type="button" value="1" onclick="cal.value+='1'">
+                <input type="button" value="2" onclick="cal.value+='2'">
+                <input type="button" value="3" onclick="cal.value+='3'">
+                <input type="button" value="+" onclick="cal.value+='+'">
+            </div>
+            <div class="rows">
+                <input type="button" value="4" onclick="cal.value+='4'">
+                <input type="button" value="5" onclick="cal.value+='5'">
+                <input type="button" value="6" onclick="cal.value+='6'">
+                <input type="button" value="-" onclick="cal.value+='-'">
+            </div>            
+            <div class="rows">
+                <input type="button" value="7" onclick="cal.value+='7'">
+                <input type="button" value="8" onclick="cal.value+='8'">
+                <input type="button" value="9" onclick="cal.value+='9'">
+                <input type="button" value="*" onclick="cal.value+='*'">
+            </div>            
+            <div class="rows">
+                <input type="button" value="0" onclick="cal.value+='0'">
+                <input type="button" value="=" onclick="cal.value=eval(cal.value)">
+                <input type="button" value="C" onclick="cal.value=''">
+                <input type="button" value="/" onclick="cal.value+='/'">
+            </div>        
+        </div>
+    </body>
+</html>
+```
 
 
 ## OUTPUT
+
+<img width="1443" height="731" alt="{F150B7DB-8D70-4DC8-9CA4-5BC6E56411AD}" src="https://github.com/user-attachments/assets/fade33ee-f471-4baf-92c2-fb7661db045e" />
+<img width="1464" height="732" alt="{A9A537CB-15BA-469E-AC0F-F67707DFBE23}" src="https://github.com/user-attachments/assets/6306c4c0-401e-4893-80c3-53f3b3bbe5a2" />
 
 
 ## RESULT
